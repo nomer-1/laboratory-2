@@ -118,7 +118,12 @@ marta	Marta
 6. Повний оновлений конструктор
 Ось як повинен виглядати конструктор після виконання завдання:
 
+<img width="472" height="322" alt="image" src="https://github.com/user-attachments/assets/d9f333c5-1487-46c8-9503-51d5c9d047a5" />
 
+
+
+
+<img width="323" height="235" alt="image" src="https://github.com/user-attachments/assets/06010790-5f1f-4fc3-843e-f28616a48a37" />
 
 
 
